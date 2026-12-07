@@ -1,0 +1,50 @@
+body {
+    background-color: red
+}
+
+h1 {
+    text-align: center;
+    color: rgb(84, 141, 141);
+
+}
+img{
+    width: 300px;
+height:300px;
+object-fit: cover ;
+transition: all 1s;
+}
+.image-box{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center;
+gap: 30px;
+
+}
+p {
+position: absolute;
+left: 0px;
+bottom: 0px;
+width: 300px;
+margin: 0;
+text-align: center;
+font-size: 23px;
+color: blanchedalmond;
+padding-top: 15px;
+padding-bottom: 20px;
+background: linear-gradient(rgb(10, 6, 6),rgb(75, 153, 149));
+transform:translateY(67px);
+transition: all 1s;
+}
+
+.image{
+    position: relative;
+    overflow: hidden;
+}
+
+.image:hover p {
+    transform: translate(0px);
+}
+.image:hover img{
+    transform: scale(1.2);
+    filter:brightness(80%) ;
+}
